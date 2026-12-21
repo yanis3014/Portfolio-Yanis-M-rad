@@ -1,6 +1,5 @@
-import HomeView from '@/components/HomeView';
-import { readSolverSources } from '@/lib/solverSource';
+import OnePage from '@/components/OnePage';
 
-export default async function HomePage() {
-  return <HomeView {...await readSolverSources()} />;
+export default function HomePage() {
+  return <OnePage />;
 }

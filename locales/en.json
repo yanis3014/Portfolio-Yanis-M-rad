@@ -1,98 +1,70 @@
 {
-  "nav": { "projects": "Work", "lab": "Lab", "about": "About", "contact": "Contact", "open": "Open the menu", "close": "Close the menu", "main": "Main navigation", "skip": "Skip to content" },
-  "theme": { "toLight": "Switch to light theme", "toDark": "Switch to dark theme" },
-  "language": { "switch": "Français", "label": "Lire ce site en français" },
+  "nav": { "skip": "Skip to content", "main": "Main navigation", "projects": "Projects", "profile": "Profile", "contact": "Contact" },
+  "language": { "switch": "FR", "label": "Lire ce site en français" },
   "hero": {
-    "title": "Websites and software for every trade.",
-    "intro": "I’m Yanis M’rad. I study computer engineering at Polytech Nice Sophia, and I design websites and apps for shops, associations and companies.",
-    "contact": "Talk about your project",
-    "projects": "See the work",
-    "choose": "Choose a trade",
-    "grid": "Nonogram grid, picture: {name}",
-    "solving": "The program reads the numbers and works out the picture…",
-    "solved": "Picture found in {time} ms, from the numbers alone.",
-    "failed": "Your browser cannot run the program. Here is the finished picture.",
-    "open": "See the {name} project"
+    "photo": "Yanis M’rad, smiling, sitting by a large window",
+    "role": "Developer, on a work-study contract at Kyndryl. I also build websites and apps for clients.",
+    "school": "Computer engineering student, Polytech Nice Sophia",
+    "projects": "See my projects",
+    "contact": "Write to me"
   },
-  "work": { "title": "Selected work", "all": "All projects" },
-  "services": {
-    "title": "What I can build for you",
-    "items": [
-      { "title": "A site that gets you found and contacted", "text": "For a shop, a craftsperson or a restaurant. Clear pages, good photos, a solid place on Google and a site that feels right on a phone.", "projects": ["thomas-bouilhol", "grand-cafe-de-france", "terrascape-azur"] },
-      { "title": "A tool to replace the Excel file", "text": "Stock, tracking, alerts: a simple app the whole team can use, with the right access for each person.", "projects": ["labo-stock"] },
-      { "title": "Registration for your event", "text": "Form, payment tracking, participant list and an area for the organisers.", "projects": ["pharmathon-monastir", "forum-recherche-monastir"] },
-      { "title": "A complete application", "text": "Accounts, data, real time, administration. I build the interface and what runs behind it.", "projects": ["dinary-payment-app"] },
-      { "title": "A custom program", "text": "A calculation to automate, a scheduling or optimisation problem, in C, Java or Python.", "projects": ["nonogram-constraint-solver"] }
-    ]
+  "projects": {
+    "title": "My projects",
+    "others": "More projects",
+    "details": "See the project",
+    "screen": "Page from the {name} project",
+    "close": "Close",
+    "need": "The need",
+    "work": "What I built",
+    "technologies": "Technologies",
+    "code": "See the code",
+    "image": "{name}, screenshot {n}"
   },
-  "lab": {
-    "title": "And under the hood?",
-    "intro": "Draw in the first grid. A program written in C receives only the numbers, never your drawing, and has to find it again. I started working on these grids, called nonograms, during my internship at CNRS.",
-    "draw": "Your drawing",
-    "drawHelp": "Click or drag to fill cells. With a keyboard: arrows to move, space to fill.",
-    "cell": "Row {row}, column {column}",
-    "found": "What the program finds",
-    "foundGrid": "Grid solved by the program",
-    "random": "Random drawing",
-    "clear": "Clear",
-    "one": "Only one drawing matches these numbers. Found in {time} ms.",
-    "many": "Several drawings give the same numbers. In yellow, cells that change from one to another. Found in {time} ms.",
-    "empty": "The grid is empty. Fill in a few cells.",
-    "failed": "Your browser cannot run the program.",
-    "codeTitle": "The same algorithm in three languages",
-    "tabs": "Language",
-    "c": "This is the version running on the page, compiled to WebAssembly. It weighs {size} KB.",
-    "java": "The object-oriented version, with immutable lines.",
-    "python": "The shortest one. The @cache decorator avoids doing the same work twice.",
-    "source": "Read the full file on GitHub"
+  "profile": {
+    "title": "What brings you here?",
+    "recruiter": "I’m hiring",
+    "client": "I have a project",
+    "intro": "I split my time between the company, engineering school and my clients, in Nice and in Tunisia.",
+    "journeyTitle": "Background",
+    "journey": [
+      { "date": "Since 2026", "title": "Kyndryl", "text": "Work-study contract" },
+      { "date": "Since 2026", "title": "Polytech Nice Sophia", "text": "Computer engineering degree" },
+      { "date": "2025", "title": "CNRS, I3S laboratory", "text": "Research internship in constraint programming, in Java" },
+      { "date": "2024 to 2026", "title": "Polytech Nice Sophia", "text": "Integrated preparatory cycle" }
+    ],
+    "skillsTitle": "Skills",
+    "skills": [
+      { "name": "Languages", "items": "C, Java, Python, TypeScript, SQL" },
+      { "name": "Web", "items": "Next.js, React, Tailwind CSS, Node.js, Express" },
+      { "name": "Data", "items": "PostgreSQL, Supabase, MongoDB" },
+      { "name": "Spoken languages", "items": "French, Arabic, English C1" }
+    ],
+    "cv": "Download my CV (in French)",
+    "clientIntro": "Tell me about your trade and what is missing. No technical vocabulary needed.",
+    "offers": [
+      { "title": "A showcase site", "text": "To be found on Google and contacted easily, on a phone or a computer.", "example": "thomas-bouilhol" },
+      { "title": "A management tool", "text": "To replace an Excel file: stock, tracking, alerts and access for each person.", "example": "labo-stock" },
+      { "title": "A platform", "text": "To handle registrations, payments or user accounts.", "example": "forum-recherche-monastir" }
+    ],
+    "example": "Example: {name}",
+    "describe": "Describe my project"
   },
   "testimonials": {
     "title": "What clients say",
     "items": [
-      { "quote": "He developed two essential platforms for us: the Pharmathon registration site and the Research Forum site. The result exceeded our expectations: clear interfaces, reliable registration system, payment management, complete back-office... everything was designed with seriousness and professionalism.", "name": "Selim M.", "role": "Events manager, 50th anniversary of the Monastir Faculty of Pharmacy" },
+      { "quote": "The result exceeded our expectations: clear interfaces, reliable registration system, payment management, complete back-office... everything was designed with seriousness and professionalism.", "name": "Selim M.", "role": "Events manager, 50th anniversary of the Monastir Faculty of Pharmacy" },
       { "quote": "His work was impeccable: clear documentation, well-structured API, deadlines met and a real understanding of our business needs.", "name": "Karim", "role": "Founder of Dinary" }
     ]
   },
-  "cta": { "title": "Have a project, even a vague one?", "text": "Tell me in a few lines what you do and what is missing. No technical vocabulary needed.", "contact": "Write to Yanis" },
-  "projects": { "title": "Work", "intro": "Websites, applications and programs for very different trades." },
-  "project": { "back": "All projects", "need": "The need", "work": "What I built", "technologies": "Technologies", "code": "See the code", "image": "{name}, screenshot {n}", "next": "Next project", "tryLab": "Try a solver in the lab" },
-  "about": {
-    "title": "About",
-    "photo": "Yanis M’rad, smiling, sitting by a large window",
-    "p1": "I study computer engineering at Polytech Nice Sophia, on a work-study contract with Kyndryl. Alongside that, I build websites and apps for clients in Nice and in Tunisia.",
-    "p2": "I like both ends of the job equally: listening to a florist describe his work to turn it into a site, and finding out why an algorithm takes ten times too long.",
-    "p3": "Away from the screen, I have played the piano for 11 years and taught it, I hold a black belt in Shotokan karate and I scuba dive.",
-    "cv": "Download my CV (in French)",
-    "skillsTitle": "What I use",
-    "skills": [
-      { "name": "Languages", "items": "C, Java, Python, TypeScript, JavaScript, SQL" },
-      { "name": "Websites and apps", "items": "Next.js, React, Tailwind CSS, Node.js, Express" },
-      { "name": "Data", "items": "PostgreSQL, Supabase, MongoDB" },
-      { "name": "Algorithms", "items": "Constraint programming, Choco-Solver, performance analysis" },
-      { "name": "Going live", "items": "Git, Vercel, VPS server, search optimisation" },
-      { "name": "Spoken languages", "items": "French, Arabic, English (C1)" }
-    ],
-    "journeyTitle": "Background",
-    "journey": [
-      { "date": "Since 2026", "title": "Computer engineering degree, Polytech Nice Sophia", "text": "On a work-study contract with Kyndryl." },
-      { "date": "2025", "title": "Internship at the I3S laboratory, CNRS, Sophia Antipolis", "text": "Generating and solving nonograms with constraint programming." },
-      { "date": "2024 to 2026", "title": "Integrated preparatory cycle, Polytech Nice Sophia", "text": "Algorithms, mathematics, programming and first client projects." },
-      { "date": "2024", "title": "Tunisian baccalaureate, Monastir", "text": "Sciences, with honours." },
-      { "date": "2023", "title": "French general baccalaureate", "text": "With highest honours." }
-    ]
-  },
   "contact": {
-    "title": "Let’s talk about your project",
-    "intro": "What do you do? What should the site or app make possible? A few lines are enough to start.",
+    "title": "Have a project or a position to offer?",
     "name": "Your name",
     "email": "Your email",
     "message": "Your message",
     "send": "Send the message",
     "sending": "Sending…",
     "success": "Message sent. I will reply as soon as I can.",
-    "error": "The message was not sent. Try again, or write directly to {email}.",
-    "direct": "Or directly"
+    "error": "The message was not sent. Try again, or write directly to {email}."
   },
-  "footer": { "source": "Code for this site" },
-  "notFound": { "title": "This page does not exist", "text": "The link may be out of date. The projects are still here.", "home": "Back to the home page" }
+  "notFound": { "title": "This page does not exist", "text": "The link may be out of date. The whole site now fits on one page.", "home": "Go to the home page" }
 }

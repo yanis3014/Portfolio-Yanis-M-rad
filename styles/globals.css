@@ -4,134 +4,232 @@
 
 @layer base {
   :root {
-    color-scheme: light;
-    --paper: 238 241 248;
-    --ink: 14 20 60;
-    --soft: 74 82 122;
-    --line: 199 206 226;
-    --link: 31 47 224;
-    --outremer: 31 47 224;
-    --nuit: 14 20 60;
-    --mimosa: 255 207 51;
-  }
-  .dark {
-    color-scheme: dark;
-    --paper: 11 15 46;
-    --ink: 233 237 250;
-    --soft: 164 173 212;
-    --line: 46 54 104;
-    --link: 160 172 255;
-    --outremer: 31 47 224;
-    --nuit: 5 8 30;
+    --header: 4rem;
+    --ease: cubic-bezier(0.22, 0.8, 0.2, 1);
   }
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: 5rem;
+    scroll-padding-top: var(--header);
   }
   body {
-    @apply bg-paper text-ink font-sans text-[1.0625rem] leading-relaxed antialiased;
+    @apply bg-white font-sans text-[1.0625rem] leading-normal text-ink antialiased sm:text-lg;
   }
   h1,
   h2,
   h3 {
-    @apply font-display text-balance;
-    font-stretch: 112%;
-    line-height: 1.05;
-    letter-spacing: -0.02em;
-  }
-  h1 {
-    @apply text-[clamp(2.4rem,5.4vw,4.75rem)] font-extrabold;
-    line-height: 1.1;
+    @apply text-balance font-semibold;
+    letter-spacing: -0.025em;
+    line-height: 1.06;
   }
   h2 {
-    @apply text-[clamp(1.9rem,3.6vw,3rem)] font-extrabold;
-  }
-  h3 {
-    @apply text-xl font-bold;
-    line-height: 1.2;
-    letter-spacing: -0.01em;
+    @apply text-[clamp(2.1rem,4.4vw,3.6rem)];
   }
   :focus-visible {
-    outline: 3px solid rgb(var(--mimosa));
-    outline-offset: 3px;
-    box-shadow: 0 0 0 3px rgb(var(--nuit));
-  }
-  @media (prefers-reduced-motion: reduce) {
-    html {
-      scroll-behavior: auto;
-    }
-    *,
-    *::before,
-    *::after {
-      animation-duration: 0.01ms !important;
-      transition-duration: 0.01ms !important;
-    }
+    outline: 3px solid currentColor;
+    outline-offset: 4px;
   }
 }
 
 @layer components {
   .wrap {
-    @apply mx-auto w-full max-w-[78rem] px-5 sm:px-8;
+    @apply mx-auto w-full max-w-[80rem] px-5 sm:px-8;
   }
   .btn {
-    @apply inline-flex min-h-12 items-center justify-center gap-2 px-5 font-semibold transition-colors;
-  }
-  .btn-mimosa {
-    @apply btn bg-mimosa text-[rgb(14_20_60)] hover:bg-white;
-  }
-  .btn-outline {
-    @apply btn border border-current hover:bg-white hover:text-[rgb(14_20_60)];
+    @apply inline-flex min-h-12 items-center justify-center px-6 font-semibold transition-colors duration-200;
   }
   .btn-ink {
-    @apply btn bg-ink text-paper hover:bg-link;
+    @apply btn bg-ink text-white hover:bg-teal;
   }
-  .anchor {
-    @apply font-semibold text-link underline decoration-1 underline-offset-4 hover:decoration-2;
+  .btn-line {
+    @apply btn border border-current hover:bg-ink hover:text-white;
+  }
+  /* Souligné qui se redessine au survol. */
+  .link {
+    @apply inline-flex min-h-11 items-center font-semibold;
+  }
+  .link > span {
+    background: linear-gradient(currentColor, currentColor) 0 100% / 100% 1.5px no-repeat;
+    padding-bottom: 3px;
+  }
+  .link:hover > span {
+    animation: redraw 500ms var(--ease);
   }
 }
 
-/* Nonogramme : la grille hérite de la couleur du texte autour d'elle. */
-.nonogram rect {
-  fill: currentColor;
-  transition: fill-opacity 140ms ease-out;
-}
-.nonogram .cell-0,
-.nonogram .cell-2 {
-  fill-opacity: 0.09;
-}
-.nonogram .cell-1 {
-  fill-opacity: 1;
-}
-.nonogram .cell-3 {
-  fill: rgb(var(--mimosa));
-  fill-opacity: 1;
-}
-.nonogram .dot {
-  fill: currentColor;
-  fill-opacity: 0.45;
-}
-.nonogram text {
-  fill: currentColor;
-  font: 500 0.46px '"Martian Mono Variable"', ui-monospace, monospace;
-  font-family: 'Martian Mono Variable', ui-monospace, monospace;
+@keyframes redraw {
+  from {
+    background-size: 0 1.5px;
+  }
 }
 
-/* Coloration du code (Shiki, générée à la compilation). */
-.code {
-  --shiki-foreground: #dfe4fb;
-  --shiki-background: transparent;
-  --shiki-token-constant: #ffcf33;
-  --shiki-token-string: #ffcf33;
-  --shiki-token-comment: #929ccf;
-  --shiki-token-keyword: #93a4ff;
-  --shiki-token-parameter: #dfe4fb;
-  --shiki-token-function: #ffffff;
-  --shiki-token-string-expression: #ffcf33;
-  --shiki-token-punctuation: #b4bce6;
-  --shiki-token-link: #93a4ff;
+/* --- Ouverture : la photo se dévoile, puis le nom monte ligne par ligne. --- */
+.hero-photo {
+  animation: unveil 1100ms var(--ease) backwards;
 }
-.code pre {
-  @apply font-mono text-[0.72rem] leading-[1.75] sm:text-[0.78rem];
-  font-stretch: 87.5%;
-  outline-offset: -3px;
+.hero-photo img {
+  animation: settle 1700ms var(--ease) backwards;
+}
+.hero-line {
+  display: inline-block;
+  vertical-align: top;
+  overflow: hidden;
+  /* laisse passer les jambages et les accents sans les couper */
+  padding: 0.12em 0.06em 0.14em 0;
+  margin: -0.12em 0 -0.14em;
+}
+@media (min-width: 768px) {
+  .hero-line {
+    display: block;
+  }
+}
+.hero-line > span {
+  display: block;
+  animation: rise 900ms var(--ease) backwards;
+}
+.hero-text {
+  animation: appear 700ms ease-out 750ms backwards;
+}
+@keyframes unveil {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+@keyframes settle {
+  from {
+    transform: scale(1.18);
+  }
+}
+@keyframes rise {
+  from {
+    transform: translateY(115%);
+  }
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+/* --- Projets : chaque bande se pose sur la précédente. ---
+   --stick : hauteur d'accroche, --read : avancée de la lecture (0 à 1),
+   --cover : recouvrement par la bande suivante (0 à 1). Calculés dans Bands.tsx. */
+.band {
+  position: sticky;
+  top: var(--stick, var(--header));
+  min-height: calc(100svh - var(--header));
+  overflow: hidden;
+}
+.band-content {
+  transform: translateY(calc(var(--cover, 0) * -5rem));
+  opacity: calc(1 - var(--cover, 0) * 0.65);
+}
+.band-hold {
+  height: 85svh;
+}
+.screen {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  container-type: size;
+}
+@media (max-width: 767px) {
+  .screen:has(.screen-page) {
+    aspect-ratio: 1;
+  }
+}
+.screen-page {
+  display: block;
+  width: 100%;
+  height: auto;
+  transform: translateY(calc(var(--read, 0) * (100cqh - 100%)));
+  will-change: transform;
+}
+.screen-still {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  transform: scale(calc(0.93 + var(--read, 0) * 0.07));
+}
+
+/* --- Fiche d'un projet --- */
+.sheet {
+  margin: 0 0 0 auto;
+  width: min(46rem, 100vw);
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  overscroll-behavior: contain;
+}
+.sheet[open] {
+  animation: slide-in 520ms var(--ease);
+}
+.sheet::backdrop {
+  background: rgb(0 0 0 / 0.55);
+  animation: fade 300ms ease-out;
+}
+.sheet.closing {
+  animation: slide-in 260ms ease-in reverse forwards;
+}
+.sheet.closing::backdrop {
+  opacity: 0;
+  transition: opacity 240ms;
+}
+@keyframes slide-in {
+  from {
+    transform: translateX(100%);
+  }
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+
+/* --- Profil : contenu qui change selon le visiteur --- */
+.stagger > * {
+  animation: appear 520ms var(--ease) backwards;
+}
+.stagger > :nth-child(2) {
+  animation-delay: 80ms;
+}
+.stagger > :nth-child(3) {
+  animation-delay: 160ms;
+}
+.stagger > :nth-child(4) {
+  animation-delay: 240ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after,
+  ::backdrop {
+    animation: none !important;
+    transition: none !important;
+  }
+  .band {
+    position: relative;
+    top: 0;
+    min-height: 0;
+  }
+  .band-hold {
+    display: none;
+  }
+  .band-content,
+  .screen-page,
+  .screen-still {
+    transform: none;
+    opacity: 1;
+  }
 }

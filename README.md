@@ -1,6 +1,6 @@
 # Portfolio de Yanis M'rad
 
-Le code de [yanismrad.fr](https://yanismrad.fr) : Next.js 14, TypeScript, Tailwind CSS, et un solveur de nonogrammes écrit en C.
+Le code de [yanismrad.fr](https://yanismrad.fr) : une page unique en Next.js 14, TypeScript et Tailwind CSS.
 
 ## Lancer le site
 
@@ -10,30 +10,22 @@ npm run dev      # http://localhost:3000
 npm run build    # version de production
 ```
 
-## Ajouter une réalisation
+## Modifier le contenu
 
-1. Créer `public/work/<slug>/` et y placer les captures : `1.webp`, `2.webp`, etc. La première sert de couverture.
-2. Ajouter une entrée dans `data/projects.ts`, avec les textes en français et en anglais.
-
-La page du projet, la liste et le sitemap se mettent à jour tout seuls.
-
-Les autres textes du site sont dans `locales/fr.json` et `locales/en.json`. L'e-mail et les liens sont dans `lib/site.ts`.
-
-## Le solveur de nonogrammes
-
-Un nonogramme est un dessin caché derrière des chiffres : chaque ligne et chaque colonne indique la longueur de ses blocs noirs.
-
-| Fichier | Rôle |
+| Quoi | Où |
 |-|-|
-| `solver/nonogram.c` | Version exécutée par le site, compilée en WebAssembly |
-| `solver/Nonogram.java`, `solver/nonogram.py` | Le même algorithme en Java et en Python |
-| `solver/test.mjs` | Compare les trois versions entre elles et à une recherche exhaustive |
-| `lib/solver.ts` | Appelle le programme C depuis la page |
-| `lib/pictograms.ts` | Les dessins de l'accueil |
+| Les projets (textes français et anglais, liens, technologies) | `data/projects.ts` |
+| Tous les autres textes | `locales/fr.json` et `locales/en.json` |
+| L'e-mail et les liens | `lib/site.ts` |
+| Les images d'un projet | `public/work/<slug>/1.webp`, `2.webp`, etc. |
+| Le CV | `public/documents/cv.pdf` |
 
-**Principe.** Pour une ligne, `place(k, p)` essaie de poser les blocs restants à partir de la case `p`, avec mémoïsation, et note ce que chaque case peut devenir. Une case qui ne peut être que noire, ou que vide, est déduite. On alterne lignes et colonnes jusqu'à ce que plus rien ne change. S'il reste des inconnues, on essaie les deux valeurs d'une case et on s'arrête à la deuxième solution, ce qui suffit pour savoir que la grille est ambiguë.
+## Ajouter un projet
 
-```bash
-npm run test:solver     # nécessite java, javac et python3
-npm run build:solver    # après une modification du C ; nécessite clang et wasm-ld
-```
+1. Placer les captures dans `public/work/<slug>/`. La première sert de couverture.
+2. Ajouter une entrée dans `data/projects.ts`. Le projet apparaît dans « D'autres projets ».
+3. Pour le montrer en grand, ajouter son slug à `featured` dans le même fichier et une couleur dans `components/Bands.tsx`. Une capture de la page entière, `page.webp`, défile alors dans le cadre.
+
+## Animations
+
+Elles sont en CSS (`styles/globals.css`). `components/Bands.tsx` calcule seulement l'avancée du défilement et la transmet au CSS. Elles sont désactivées pour les visiteurs qui ont demandé moins d'animations dans les réglages de leur appareil.

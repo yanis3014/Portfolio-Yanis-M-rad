@@ -1,50 +1,43 @@
-import '@fontsource-variable/anybody/wdth.css';
-import '@fontsource-variable/instrument-sans/index.css';
-import '@fontsource-variable/martian-mono/wdth.css';
+import '@fontsource-variable/schibsted-grotesk';
 import '@/styles/globals.css';
 import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
-import Footer from '@/components/Footer';
-import Navbar from '@/components/Navbar';
-import { ThemeProvider, themeScript } from '@/components/ThemeProvider';
+import Header from '@/components/Header';
 import { LocaleProvider } from '@/contexts/LocaleContext';
 import { site } from '@/lib/site';
 
-const title = "Yanis M'rad, sites et logiciels pour tous les métiers";
+const title = "Yanis M'rad, développeur web et logiciel à Nice";
 const description =
-  'Sites et applications pour les commerces, les associations et les entreprises, à Nice et à distance. Par Yanis M’rad, élève ingénieur en informatique à Polytech Nice Sophia.';
+  'Développeur, alternant chez Kyndryl et élève ingénieur à Polytech Nice Sophia. Sites et applications sur mesure pour les commerces, les associations et les entreprises.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: title, template: "%s | Yanis M'rad" },
+  title,
   description,
   authors: [{ name: site.name, url: site.url }],
   alternates: { canonical: '/' },
-  openGraph: { title, description, url: '/', siteName: site.name, type: 'website', locale: 'fr_FR', images: [{ url: '/og-image.png', width: 1200, height: 630 }] },
+  openGraph: {
+    title,
+    description,
+    url: '/',
+    siteName: site.name,
+    type: 'website',
+    locale: 'fr_FR',
+    images: [{ url: '/og-image.jpg', width: 1200, height: 630 }],
+  },
   twitter: { card: 'summary_large_image' },
   verification: { google: 'google-site-verification=GMNSESECTK92DWplkB8fhlad11QIWD6wD6gRg7btlHQ' },
 };
 
-export const viewport: Viewport = {
-  themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#eef1f8' },
-    { media: '(prefers-color-scheme: dark)', color: '#0b0f2e' },
-  ],
-};
+export const viewport: Viewport = { themeColor: '#ffffff' };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="fr" suppressHydrationWarning>
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
-      </head>
+    <html lang="fr">
       <body>
         <LocaleProvider>
-          <ThemeProvider>
-            <Navbar />
-            <main id="contenu">{children}</main>
-            <Footer />
-          </ThemeProvider>
+          <Header />
+          <main id="contenu">{children}</main>
         </LocaleProvider>
       </body>
     </html>

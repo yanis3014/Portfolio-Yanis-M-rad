@@ -1,25 +1,19 @@
 /** @type {import('tailwindcss').Config} */
-const token = (name) => `rgb(var(--${name}) / <alpha-value>)`;
-
 module.exports = {
-  darkMode: 'class',
-  content: ['./app/**/*.{ts,tsx}', './components/**/*.{ts,tsx}'],
+  content: ['./app/**/*.{ts,tsx}', './components/**/*.{ts,tsx}', './lib/**/*.ts'],
   theme: {
     extend: {
-      fontFamily: {
-        display: ['"Anybody Variable"', 'system-ui', 'sans-serif'],
-        sans: ['"Instrument Sans Variable"', 'system-ui', 'sans-serif'],
-        mono: ['"Martian Mono Variable"', 'ui-monospace', 'monospace'],
-      },
+      fontFamily: { sans: ['"Schibsted Grotesk Variable"', 'Arial', 'sans-serif'] },
       colors: {
-        paper: token('paper'), // fond de page
-        ink: token('ink'), // texte
-        soft: token('soft'), // texte secondaire
-        line: token('line'), // filets
-        link: token('link'),
-        outremer: token('outremer'), // bandeau d'accueil
-        nuit: token('nuit'), // labo
-        mimosa: token('mimosa'), // accent, avec parcimonie
+        ink: '#191919',
+        soft: '#555555',
+        line: '#d9d9d6',
+        mist: '#f1f1ef',
+        // Une couleur par projet, tirée de son site. Reprises dans le reste de la page.
+        olive: '#1d2019',
+        teal: '#0c5d55',
+        navy: '#22304a',
+        sand: '#dcc7a0',
       },
     },
   },

@@ -48,7 +48,7 @@ export function useLocale() {
   return context;
 }
 
-/** fill('Trouvé en {time} ms', { time: 3 }) donne « Trouvé en 3 ms ». */
+/** fill('Exemple : {name}', { name: 'Dinary' }) donne « Exemple : Dinary ». */
 export function fill(text: string, values: Record<string, string | number>) {
   return text.replace(/\{(\w+)\}/g, (_, key) => String(values[key] ?? ''));
 }

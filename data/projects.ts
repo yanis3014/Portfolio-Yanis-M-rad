@@ -1,11 +1,10 @@
-import type { Pictogram } from '@/lib/pictograms';
-
 export type Text = { fr: string; en: string };
 
 export type Project = {
   slug: string;
   name: string;
   year: number;
+  kind: Text;
   /** Une phrase, compréhensible sans connaissances techniques. */
   summary: Text;
   need: Text;
@@ -15,8 +14,8 @@ export type Project = {
   images: number;
   demo?: { url: string; label: Text };
   github?: string;
-  /** Dessin de la page d'accueil associé à ce projet. */
-  trade?: { pictogram: Pictogram; label: Text };
+  /** Capture de la page entière (public/work/<slug>/page.webp), qui défile sur le site. */
+  page?: { width: number; height: number };
 };
 
 const visit: Text = { fr: 'Visiter le site', en: 'Visit the site' };
@@ -26,6 +25,7 @@ export const projects: Project[] = [
     slug: 'thomas-bouilhol',
     name: 'Thomas Bouilhol',
     year: 2026,
+    kind: { fr: 'Site vitrine', en: 'Showcase site' },
     summary: {
       fr: 'Le site d’un maître fleuriste niçois : ses créations, son parcours et ses maisons.',
       en: 'The website of a master florist in Nice: his work, his career and his shops.',
@@ -54,14 +54,15 @@ export const projects: Project[] = [
     ],
     technologies: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
     images: 3,
+    page: { width: 1200, height: 5208 },
     demo: { url: 'https://www.thomasbouilhol.fr/', label: visit },
     github: 'https://github.com/yanis3014/thomas-bouilhol',
-    trade: { pictogram: 'fleuriste', label: { fr: 'Fleuriste', en: 'Florist' } },
   },
   {
     slug: 'labo-stock',
     name: 'Labo Stock',
     year: 2026,
+    kind: { fr: 'Application métier', en: 'Business app' },
     summary: {
       fr: 'L’application qui tient à jour le stock d’un laboratoire de la Faculté de Pharmacie de Monastir.',
       en: 'The app that keeps stock up to date for a laboratory at the Monastir Faculty of Pharmacy.',
@@ -95,12 +96,12 @@ export const projects: Project[] = [
       label: { fr: 'Voir la page de connexion', en: 'See the sign-in page' },
     },
     github: 'https://github.com/yanis3014/fphm-stock-management',
-    trade: { pictogram: 'laboratoire', label: { fr: 'Laboratoire', en: 'Laboratory' } },
   },
   {
     slug: 'grand-cafe-de-france',
     name: 'Grand Café de France',
     year: 2026,
+    kind: { fr: 'Site vitrine', en: 'Showcase site' },
     summary: {
       fr: 'Un site commun pour les trois adresses d’un groupe de brasseries à Nice.',
       en: 'One website for the three addresses of a brasserie group in Nice.',
@@ -116,14 +117,15 @@ export const projects: Project[] = [
     ],
     technologies: ['Next.js', 'TypeScript', 'Tailwind CSS'],
     images: 5,
+    page: { width: 1200, height: 3958 },
     demo: { url: 'https://grand-cafe-de-france.vercel.app/', label: visit },
     github: 'https://github.com/yanis3014/GrandCafeDeFrance',
-    trade: { pictogram: 'cafe', label: { fr: 'Café, restaurant', en: 'Café, restaurant' } },
   },
   {
     slug: 'terrascape-azur',
     name: 'Terrascape',
     year: 2026,
+    kind: { fr: 'Site vitrine', en: 'Showcase site' },
     summary: {
       fr: 'Le site d’une entreprise qui nettoie et entretient les terrasses de la Côte d’Azur.',
       en: 'The website of a company that cleans and maintains terraces on the French Riviera.',
@@ -139,14 +141,15 @@ export const projects: Project[] = [
     ],
     technologies: ['Next.js', 'TypeScript', 'Tailwind CSS'],
     images: 5,
-    demo: { url: 'https://terrascape06.com/', label: visit },
+    page: { width: 1200, height: 2717 },
+    demo: { url: 'https://www.terrascape06.com/', label: visit },
     github: 'https://github.com/yanis3014/Terrascape-azur',
-    trade: { pictogram: 'terrasse', label: { fr: 'Services', en: 'Services' } },
   },
   {
     slug: 'pharmathon-monastir',
     name: 'Pharmathon',
     year: 2025,
+    kind: { fr: 'Inscriptions à une course', en: 'Race registration' },
     summary: {
       fr: 'Les inscriptions à la course et à la marche des 50 ans de la Faculté de Pharmacie de Monastir.',
       en: 'Registration for the run and walk marking 50 years of the Monastir Faculty of Pharmacy.',
@@ -164,12 +167,12 @@ export const projects: Project[] = [
     images: 3,
     demo: { url: 'https://marathon-marchaton-pharmacy.vercel.app/', label: visit },
     github: 'https://github.com/yanis3014/marathon-marchaton-pharmacy',
-    trade: { pictogram: 'evenement', label: { fr: 'Événement', en: 'Event' } },
   },
   {
     slug: 'dinary-payment-app',
     name: 'Dinary',
     year: 2025,
+    kind: { fr: 'Paiement mobile', en: 'Mobile payments' },
     summary: {
       fr: 'Une application de paiement par QR code pensée pour l’Algérie.',
       en: 'A QR code payment app designed for Algeria.',
@@ -186,12 +189,12 @@ export const projects: Project[] = [
     ],
     technologies: ['Node.js', 'Express', 'MongoDB', 'Socket.io', 'React Native'],
     images: 7,
-    trade: { pictogram: 'paiement', label: { fr: 'Paiement', en: 'Payments' } },
   },
   {
     slug: 'forum-recherche-monastir',
     name: 'Forum de la Recherche',
     year: 2025,
+    kind: { fr: 'Plateforme d’événement', en: 'Event platform' },
     summary: {
       fr: 'Programme, ateliers et inscriptions payantes d’un forum scientifique.',
       en: 'Programme, workshops and paid registration for a scientific forum.',
@@ -214,6 +217,7 @@ export const projects: Project[] = [
     slug: 'nonogram-constraint-solver',
     name: 'Nonogrammes au CNRS',
     year: 2025,
+    kind: { fr: 'Stage de recherche', en: 'Research internship' },
     summary: {
       fr: 'Un mois de stage au laboratoire I3S pour générer et résoudre des grilles logiques.',
       en: 'A one-month internship at the I3S laboratory, generating and solving logic grids.',
@@ -234,7 +238,8 @@ export const projects: Project[] = [
 
 export const findProject = (slug: string) => projects.find((project) => project.slug === slug);
 
-/** Projets reliés à un dessin de l'accueil, dans l'ordre d'affichage. */
-export const trades = projects.filter(
-  (project): project is Project & { trade: NonNullable<Project['trade']> } => Boolean(project.trade),
+/** Les projets montrés en grand, dans l'ordre, puis les autres. */
+export const featured = ['thomas-bouilhol', 'labo-stock', 'grand-cafe-de-france', 'terrascape-azur'].map(
+  (slug) => findProject(slug)!,
 );
+export const others = projects.filter((project) => !featured.includes(project));
