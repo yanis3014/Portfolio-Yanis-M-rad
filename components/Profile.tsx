@@ -63,9 +63,6 @@ export default function Profile({ onOpen }: { onOpen: (project: Project) => void
                   </div>
                 ))}
               </dl>
-              <a href="/documents/cv.pdf" download="CV Yanis Mrad.pdf" className="btn mt-8 bg-white text-ink hover:bg-sand">
-                {m.profile.cv}
-              </a>
             </div>
           </div>
         ) : (
