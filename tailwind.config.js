@@ -1,50 +1,21 @@
-const { fontFamily } = require('tailwindcss/defaultTheme');
-
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  darkMode: 'class',
-  content: [
-    './app/**/*.{ts,tsx}',
-    './components/**/*.{ts,tsx}',
-    './pages/**/*.{ts,tsx}'
-  ],
+  content: ['./app/**/*.{ts,tsx}', './components/**/*.{ts,tsx}', './lib/**/*.ts'],
   theme: {
     extend: {
-      fontFamily: {
-        sans: ['Inter', ...fontFamily.sans]
-      },
+      fontFamily: { sans: ['"Schibsted Grotesk Variable"', 'Arial', 'sans-serif'] },
       colors: {
-        primary: {
-          DEFAULT: '#1e3a5f', // marine foncé
-          dark: '#0f2340',
-          light: '#2d4a7c',
-        },
-        secondary: {
-          DEFAULT: '#f5f5f0', // blanc cassé
-          dark: '#e8e8e3',
-        },
-        accent: {
-          DEFAULT: '#3b82f6', // bleu vif
-          dark: '#2563eb',
-        },
-        background: {
-          DEFAULT: '#f5f5f0', // jour : fond blanc cassé
-          dark: '#0a0a0a', // nuit : fond noir/bleu très foncé
-        },
-        card: {
-          DEFAULT: '#ffffff', // jour : cartes blanc pur
-          dark: '#111111', // nuit : cartes noir/bleu foncé
-        },
-        text: {
-          DEFAULT: '#1e3a5f', // jour : texte marine
-          dark: '#f5f5f0', // nuit : texte blanc cassé
-        },
-        muted: {
-          DEFAULT: '#64748b', // jour : gris doux
-          dark: '#94a3b8', // nuit : gris plus clair
-        },
-      }
-    }
+        ink: '#191919',
+        soft: '#555555',
+        line: '#d9d9d6',
+        mist: '#f1f1ef',
+        // Une couleur par projet, tirée de son site. Reprises dans le reste de la page.
+        olive: '#1d2019',
+        teal: '#0c5d55',
+        navy: '#22304a',
+        sand: '#dcc7a0',
+      },
+    },
   },
-  plugins: []
+  plugins: [],
 };

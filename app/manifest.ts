@@ -4,22 +4,11 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Yanis M'Rad | Portfolio Développeur",
     short_name: "Yanis M'Rad",
-    description: "Portfolio de Yanis M'Rad, développeur web spécialisé en Next.js, TypeScript et Tailwind.",
+    description: "Développeur web et logiciel à Nice.",
     start_url: '/',
     display: 'standalone',
     background_color: '#ffffff',
-    theme_color: '#000000',
-    icons: [
-      {
-        src: '/favicon-192x192.png',
-        sizes: '192x192',
-        type: 'image/png',
-      },
-      {
-        src: '/favicon-512x512.png',
-        sizes: '512x512',
-        type: 'image/png',
-      },
-    ],
+    theme_color: '#dcc7a0',
+    icons: [{ src: '/icon.png', sizes: 'any', type: 'image/png' }],
   }
 }
