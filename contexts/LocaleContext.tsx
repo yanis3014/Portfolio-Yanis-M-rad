@@ -1,47 +1,54 @@
-"use client";
+'use client';
 
-import { createContext, useContext, useState, ReactNode } from 'react';
+import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
 import en from '@/locales/en.json';
 import fr from '@/locales/fr.json';
 
-type Locale = 'en' | 'fr';
-type Translations = typeof en;
+export type Locale = 'fr' | 'en';
+type Messages = typeof fr;
 
-interface LocaleContextType {
+const messages: Record<Locale, Messages> = { fr, en };
+
+const LocaleContext = createContext<{
   locale: Locale;
   setLocale: (locale: Locale) => void;
-  t: (key: string) => string;
-}
-
-const LocaleContext = createContext<LocaleContextType | undefined>(undefined);
-
-const translations: Record<Locale, Translations> = { en, fr };
+  m: Messages;
+} | null>(null);
 
 export function LocaleProvider({ children }: { children: ReactNode }) {
   const [locale, setLocale] = useState<Locale>('fr');
 
-  const t = (key: string): string => {
-    const keys = key.split('.');
-    let value: any = translations[locale];
-    for (const k of keys) {
-      if (value && typeof value === 'object' && k in value) {
-        value = value[k];
-      } else {
-        return key;
-      }
-    }
-    return typeof value === 'string' ? value : key;
+  useEffect(() => {
+    try {
+      if (localStorage.getItem('locale') === 'en') setLocale('en');
+    } catch {}
+  }, []);
+
+  useEffect(() => {
+    document.documentElement.lang = locale;
+  }, [locale]);
+
+  const choose = (next: Locale) => {
+    setLocale(next);
+    try {
+      localStorage.setItem('locale', next);
+    } catch {}
   };
 
   return (
-    <LocaleContext.Provider value={{ locale, setLocale, t }}>
+    <LocaleContext.Provider value={{ locale, setLocale: choose, m: messages[locale] }}>
       {children}
     </LocaleContext.Provider>
   );
 }
 
 export function useLocale() {
-  const ctx = useContext(LocaleContext);
-  if (!ctx) throw new Error('useLocale must be used within LocaleProvider');
-  return ctx;
+  const context = useContext(LocaleContext);
+  if (!context) throw new Error('useLocale doit être utilisé dans LocaleProvider');
+  return context;
+}
+
+/** fill('Trouvé en {time} ms', { time: 3 }) donne « Trouvé en 3 ms ». */
+export function fill(text: string, values: Record<string, string | number>) {
+  return text.replace(/\{(\w+)\}/g, (_, key) => String(values[key] ?? ''));
 }

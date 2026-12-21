@@ -1,211 +1,98 @@
 {
-  "nav": {
-    "home": "Accueil",
-    "about": "À propos",
-    "projects": "Projets",
-    "contact": "Contact"
-  },
+  "nav": { "projects": "Réalisations", "lab": "Labo", "about": "À propos", "contact": "Contact", "open": "Ouvrir le menu", "close": "Fermer le menu", "main": "Navigation principale", "skip": "Aller au contenu" },
+  "theme": { "toLight": "Passer en thème clair", "toDark": "Passer en thème sombre" },
+  "language": { "switch": "English", "label": "Read this site in English" },
   "hero": {
-    "greeting": "Bonjour, je suis",
-    "intro": "20 ans, étudiant passionné par l'informatique et l'innovation technologique.",
-    "description": "Actuellement en 2ᵉ année de prépa intégrée à Polytech Nice Sophia Antipolis, je développe mes compétences en informatique avec un focus sur la programmation, les algorithmes et l'innovation technologique.",
-    "cta": {
-      "projects": "Voir mes projets",
-      "contact": "Me contacter",
-      "downloadCv": "Télécharger mon CV"
-    }
+    "title": "Des sites et des logiciels pour tous les métiers.",
+    "intro": "Je m’appelle Yanis M’rad. Je suis élève ingénieur en informatique à Polytech Nice Sophia, et je conçois des sites et des applications pour les commerces, les associations et les entreprises.",
+    "contact": "Parler de votre projet",
+    "projects": "Voir les réalisations",
+    "choose": "Choisissez un métier",
+    "grid": "Grille de nonogramme, dessin : {name}",
+    "solving": "Le programme lit les chiffres et retrouve le dessin…",
+    "solved": "Dessin retrouvé en {time} ms, à partir des seuls chiffres.",
+    "failed": "Votre navigateur ne peut pas lancer le programme. Voici le dessin terminé.",
+    "open": "Voir le projet {name}"
   },
-  "skills": {
-    "title": "Compétences",
-    "frontend": "Front-end",
-    "backend": "Back-end",
-    "tools": "Outils"
+  "work": { "title": "Quelques réalisations", "all": "Toutes les réalisations" },
+  "services": {
+    "title": "Ce que je peux construire pour vous",
+    "items": [
+      { "title": "Un site pour être trouvé et contacté", "text": "Pour un commerce, un artisan ou un restaurant. Des pages claires, de belles photos, une bonne place sur Google et un site agréable sur téléphone.", "projects": ["thomas-bouilhol", "grand-cafe-de-france", "terrascape-azur"] },
+      { "title": "Un outil pour remplacer le fichier Excel", "text": "Stock, suivi, alertes : une application simple que toute l’équipe peut utiliser, avec les accès qu’il faut.", "projects": ["labo-stock"] },
+      { "title": "Des inscriptions pour votre événement", "text": "Formulaire, suivi des paiements, liste des participants et espace pour les organisateurs.", "projects": ["pharmathon-monastir", "forum-recherche-monastir"] },
+      { "title": "Une application complète", "text": "Comptes, données, temps réel, administration. Je construis l’interface et ce qui tourne derrière.", "projects": ["dinary-payment-app"] },
+      { "title": "Un programme sur mesure", "text": "Un calcul à automatiser, un problème d’organisation ou d’optimisation, en C, en Java ou en Python.", "projects": ["nonogram-constraint-solver"] }
+    ]
   },
-  "recentProjects": {
-    "title": "Mes réalisations récentes",
-    "subtitle": "Découvrez deux projets web récents, conçus avec Next.js, TypeScript et Tailwind CSS.",
-    "all": "Voir tous les projets"
+  "lab": {
+    "title": "Et sous le capot ?",
+    "intro": "Dessinez dans la première grille. Un programme écrit en C reçoit uniquement les chiffres, jamais votre dessin, et doit le retrouver. J’ai commencé à travailler sur ces grilles, les nonogrammes, pendant mon stage au CNRS.",
+    "draw": "Votre dessin",
+    "drawHelp": "Cliquez ou glissez pour noircir des cases. Au clavier : flèches pour se déplacer, espace pour noircir.",
+    "cell": "Ligne {row}, colonne {column}",
+    "found": "Ce que le programme retrouve",
+    "foundGrid": "Grille résolue par le programme",
+    "random": "Dessin au hasard",
+    "clear": "Effacer",
+    "one": "Un seul dessin correspond à ces chiffres. Trouvé en {time} ms.",
+    "many": "Plusieurs dessins donnent les mêmes chiffres. En jaune, des cases qui changent de l’un à l’autre. Trouvé en {time} ms.",
+    "empty": "La grille est vide. Noircissez quelques cases.",
+    "failed": "Votre navigateur ne peut pas lancer le programme.",
+    "codeTitle": "Le même algorithme, en trois langages",
+    "tabs": "Langage",
+    "c": "C’est cette version qui tourne sur la page, compilée en WebAssembly. Elle pèse {size} Ko.",
+    "java": "La version orientée objet, avec des lignes immuables.",
+    "python": "La plus courte. Le décorateur @cache évite de refaire deux fois le même calcul.",
+    "source": "Lire le fichier complet sur GitHub"
   },
   "testimonials": {
-    "title": "Ce qu’on dit de mon travail",
-    "subtitle": "Quelques retours de collaborations récentes."
+    "title": "Ce qu’en disent les clients",
+    "items": [
+      { "quote": "Il a développé pour nous deux plateformes indispensables : le site d’inscription du Pharmathon et celui du Forum de la Recherche. Le résultat a dépassé nos attentes : interfaces claires, système d’inscriptions fiable, gestion des paiements, back-office complet… tout a été pensé avec sérieux et professionnalisme.", "name": "Selim M.", "role": "Responsable des événements, 50 ans de la Faculté de Pharmacie de Monastir" },
+      { "quote": "Son travail a été irréprochable : documentation claire, API bien structurée, délais respectés et une réelle compréhension de nos besoins métier.", "name": "Karim", "role": "Fondateur de Dinary" }
+    ]
   },
-  "blog": {
-    "title": "Actualités & articles",
-    "subtitle": "Quelques écrits sur le développement web, les outils que j’utilise et mes découvertes.",
-    "readMore": "Lire la suite",
-    "all": "Voir tous les articles"
-  },
-  "cta": {
-    "title": "Prêt à collaborer ?",
-    "subtitle": "Je suis ouvert aux missions freelance, stages, alternances et projets passionnants. Discutons de votre idée !",
-    "contact": "Me contacter",
-    "projects": "Voir mes projets"
-  },
+  "cta": { "title": "Vous avez un projet, même flou ?", "text": "Dites-moi en quelques lignes ce que vous faites et ce qui vous manque. Pas besoin de vocabulaire technique.", "contact": "Écrire à Yanis" },
+  "projects": { "title": "Réalisations", "intro": "Des sites, des applications et des programmes, pour des métiers très différents." },
+  "project": { "back": "Toutes les réalisations", "need": "Le besoin", "work": "Ce que j’ai réalisé", "technologies": "Technologies", "code": "Voir le code", "image": "{name}, capture {n}", "next": "Projet suivant", "tryLab": "Essayer un solveur dans le labo" },
   "about": {
-    "title": "À propos de moi",
-    "intro": "Je m’appelle {name}, 20 ans, étudiant passionné par le domaine de l'informatique.",
-    "presentation": "Actuellement en 2ᵉ année de prépa intégrée à Polytech Nice Sophia Antipolis, je développe mes compétences en informatique avec un focus sur la programmation, l'algorithmique et les nouvelles technologies.",
-    "passion": "Passionné par la résolution de problèmes complexes et l'innovation technologique. J'apprécie particulièrement l'aspect créatif de la programmation et la satisfaction de créer des solutions élégantes et efficaces.",
-    "journey": "Mon parcours",
-    "skills": "Compétences techniques",
-    "objectives": "Mes objectifs",
-    "goal1": "Créer des applications web innovantes qui impactent positivement la vie des utilisateurs.",
-    "goal2": "Trouver une alternance pour approfondir mes compétences en entreprise.",
-    "goal3": "Me spécialiser dans le domaine de l'Intelligence Artificielle.",
-    "goal4": "Améliorer mes compétences en développement en travaillant pour des particuliers et entreprises.",
-    "goal5": "Contribuer à des projets open source.",
-    "goal6": "Maîtriser l'accessibilité et les performances web.",
-    "contact": "On discute ?",
-    "contactSubtitle": "Je suis ouvert aux opportunités d'alternance, stages, projets freelance ou collaborations.",
-    "contactBtn": "Me contacter",
-    "timeline": {
-      "2024": {
-        "title": "2ᵉ année Prépa Intégrée",
-        "description": "Approfondissement en informatique, projets web modernes."
-      },
-      "2024-stage": {
-        "title": "Stage Laboratoire I3S",
-        "school": "CNRS - Sophia Antipolis",
-        "description": "Stage d'un mois au laboratoire I3S rattaché au CNRS. Projet de recherche sur les nonogrammes et la programmation par contraintes."
-      },
-      "2023": {
-        "title": "1ʳᵉ année Prépa Intégrée",
-        "description": "Bases en algorithmique, structures de données, programmation."
-      },
-      "2023-bac": {
-        "title": "Baccalauréat Tunisien S",
-        "school": "Tunisie",
-        "description": "Baccalauréat Sciences, mention Bien."
-      },
-      "2022": {
-        "title": "Baccalauréat Général",
-        "school": "France",
-        "description": "Spécialités Mathématiques/Physique-Chimie, mention Très Bien."
-      }
-    }
-  },
-  "nonogram": {
-    "description": "Cette première illustration montre une grille de Nonogramme entièrement vide avec uniquement les indices autour. Elle représente l'état initial du puzzle : aucune case n'est encore coloriée et seule la structure logique du problème est visible.",
-    "generation": "Cette étape correspond à la génération automatique des grilles : soit de manière aléatoire avec une densité contrôlée, soit à partir d'images converties en grilles binaires.",
-    "resolution": "Ici, la grille est remplie de manière aléatoire : on génère automatiquement des motifs de cases noires en respectant une densité cible. Cette étape illustre comment le système crée des Nonogrammes aléatoires avant même d'appliquer les solveurs.",
-    "analysis": "Cette partie illustre l'analyse des performances des solveurs en fonction de la taille de la grille, de la densité et de la structure des motifs.",
-    "details": "Cette image met en avant les étapes de résolution d'un Nonogramme. On visualise la progression du solveur qui, à partir des indices, déduit progressivement quelles cases doivent être coloriées ou laissées vides jusqu'à rendre la grille cohérente.",
-    "learnings": "Ce visuel montre un Nonogramme complètement résolu. Il illustre le résultat final après application de la programmation par contraintes : la grille respecte l'ensemble des indices et révèle le motif caché que l'on cherchait à reconstruire.",
-    "conclusion": "La dernière illustration compare le comportement des deux modèles de résolution, Ternaire et Regular, sur des puzzles similaires. Elle met en évidence leurs différences en termes de temps de calcul, de robustesse et de capacité à gérer des grilles de tailles et de structures variées.",
-    "zoomHint": "Cliquez sur l’image pour l’ouvrir en grand et mieux visualiser les détails."
-  },
-  "projects": {
-    "devSection": {
-      "title": "Projets de développement web",
-      "subtitle": "Sélection de plateformes et d'applications web complètes, développées avec des stacks modernes pour des besoins réels (événements, paiements, gestion d’utilisateurs, etc.)."
-    },
-    "algorithmsSection": {
-      "title": "Algorithmes & Programmation par contraintes",
-      "subtitle": "Projets centrés sur la modélisation de problèmes complexes, la résolution par contraintes et l’analyse de performances algorithmiques."
-    },
-    "major": {
-      "title": "Développements de programmes majeurs",
-      "subtitle": "Exploration des projets de programmation complexes réalisés en stage ou recherche, avec un focus sur les Nonogrammes et l'analyse algorithmiques.",
-      "cta": "Voir la page complète"
-    }
+    "title": "À propos",
+    "photo": "Yanis M’rad, souriant, assis près d’une baie vitrée",
+    "p1": "Je suis élève ingénieur en informatique à Polytech Nice Sophia, en alternance chez Kyndryl. À côté, je construis des sites et des applications pour des clients à Nice et en Tunisie.",
+    "p2": "J’aime autant les deux bouts du métier : écouter un fleuriste raconter son travail pour en faire un site, et chercher pourquoi un algorithme met dix fois trop de temps.",
+    "p3": "Hors écran, je joue du piano depuis 11 ans et je l’ai enseigné, je suis ceinture noire de karaté Shotokan et je plonge.",
+    "cv": "Télécharger mon CV",
+    "skillsTitle": "Ce que j’utilise",
+    "skills": [
+      { "name": "Langages", "items": "C, Java, Python, TypeScript, JavaScript, SQL" },
+      { "name": "Sites et applications", "items": "Next.js, React, Tailwind CSS, Node.js, Express" },
+      { "name": "Données", "items": "PostgreSQL, Supabase, MongoDB" },
+      { "name": "Algorithmes", "items": "Programmation par contraintes, Choco-Solver, analyse de performances" },
+      { "name": "Mise en ligne", "items": "Git, Vercel, serveur VPS, référencement" },
+      { "name": "Langues", "items": "Français, arabe, anglais (C1)" }
+    ],
+    "journeyTitle": "Parcours",
+    "journey": [
+      { "date": "Depuis 2026", "title": "Cycle ingénieur en informatique, Polytech Nice Sophia", "text": "En alternance chez Kyndryl." },
+      { "date": "2025", "title": "Stage au laboratoire I3S, CNRS, Sophia Antipolis", "text": "Génération et résolution de nonogrammes par programmation par contraintes." },
+      { "date": "2024 à 2026", "title": "Cycle préparatoire intégré, Polytech Nice Sophia", "text": "Algorithmique, mathématiques, programmation et premiers projets clients." },
+      { "date": "2024", "title": "Baccalauréat tunisien, Monastir", "text": "Sciences, mention bien." },
+      { "date": "2023", "title": "Baccalauréat général français", "text": "Mention très bien." }
+    ]
   },
   "contact": {
-    "title": "Contact",
-    "subtitle": "Une idée, un projet, ou simplement envie d’échanger ? N’hésitez pas à m’envoyer un message.",
-    "form": {
-      "name": "Nom",
-      "email": "Email",
-      "message": "Message",
-      "send": "Envoyer",
-      "success": "Merci ! Je reviens vers vous au plus vite."
-    },
-    "info": {
-      "title": "Restons en contact",
-      "email": "Email",
-      "location": "Localisation"
-    },
-    "social": "Réseaux",
-    "availability": "Disponibilité : ouvert aux stages, alternances, missions freelance et collaborations."
+    "title": "Parlons de votre projet",
+    "intro": "Quel est votre métier ? Que doit permettre le site ou l’application ? Quelques lignes suffisent pour commencer.",
+    "name": "Votre nom",
+    "email": "Votre e-mail",
+    "message": "Votre message",
+    "send": "Envoyer le message",
+    "sending": "Envoi en cours…",
+    "success": "Message envoyé. Je vous réponds dès que possible.",
+    "error": "Le message n’est pas parti. Réessayez, ou écrivez directement à {email}.",
+    "direct": "Ou directement"
   },
-  "project": {
-    "back": "Retour aux projets",
-    "technologies": "Technologies",
-    "gallery": "Captures d’écran",
-    "about": "À propos du projet",
-    "description": "Ce projet a été développé spécialement pour célébrer les 50 ans de la Faculté de Pharmacie de Monastir. Il s'agit d'une plateforme d'inscription complète pour le marathon et le marchaton organisés dans le cadre de cet anniversaire.",
-    "details": "Le site intègre un système d'inscription utilisateur avec validation des données, gestion des participants et interface d'administration pour récupérer toutes les informations des inscrits. Une attention particulière a été portée à l'expérience utilisateur et à la sécurité des données.",
-    "conclusion": "Cette plateforme a permis de centraliser efficacement les inscriptions pour l'événement tout en offrant aux organisateurs un outil de gestion complet et intuitif.",
-    "source": "Code source",
-    "demo": "Voir la démo",
-    "previous": "Image précédente",
-    "next": "Image suivante",
-    "pharmathon": {
-      "description": "Ce projet a été développé spécialement pour célébrer les 50 ans de la Faculté de Pharmacie de Monastir. Il s'agit d'une plateforme d'inscription complète pour le marathon et le marchaton organisés dans le cadre de cet anniversaire.",
-      "details": "Le site intègre un système d'inscription utilisateur avec validation des données, gestion des participants et interface d'administration pour récupérer toutes les informations des inscrits. Une attention particulière a été portée à l'expérience utilisateur et à la sécurité des données.",
-      "conclusion": "Cette plateforme a permis de centraliser efficacement les inscriptions pour l'événement tout en offrant aux organisateurs un outil de gestion complet et intuitif."
-    },
-    "terrascape": {
-      "description": "Site Web pour une entreprise de gestion et entretien des Terasses de restaurants et bars.",
-      "details": "Développement d'une vitrine professionnelle mettant en avant les services de l'entreprise, avec une galerie de réalisations et un formulaire de contact optimisé.",
-      "conclusion": "Une présence en ligne moderne et efficace pour accroître la visibilité de l'entreprise sur la Côte d'Azur."
-    },
-    "grandcafe": {
-      "description": "Site Web pour une chaîne de restaurants français située à Nice sur la Côte d'Azur.",
-      "details": "Conception d'une interface élégante mettant en valeur la carte, l'ambiance et l'histoire du restaurant. Le site sert de vitrine numérique pour attirer une clientèle locale et touristique.",
-      "conclusion": "Une présence en ligne raffinée qui reflète l'image de marque de cet établissement niçois."
-    },
-    "forum": {
-      "description": "Plateforme événementielle développée pour le Forum de la Recherche de la Faculté de Pharmacie de Monastir. Le système permet la gestion complète d'événements scientifiques avec inscriptions payantes et suivi des participants.",
-      "details": "L'application intègre trois interfaces distinctes : une interface admin pour gérer les utilisateurs et ajouter les événements au calendrier, une interface participant pour s'inscrire et effectuer les paiements, et une interface conférencier pour consulter les statistiques de présence et gérer leurs sessions.",
-      "conclusion": "Cette solution complète a facilité l'organisation du forum en automatisant la gestion des inscriptions, des paiements et en fournissant des outils de suivi en temps réel pour tous les acteurs de l'événement."
-    },
-    "nonogram": {
-      "description": "Projet de stage au laboratoire I3S consacré aux Nonogrammes et à la programmation par contraintes. L'objectif était de concevoir une chaîne complète allant de la génération automatique de grilles jusqu'à leur résolution avec Choco-Solver.",
-      "details": "J'ai développé un générateur de grilles aléatoires et à partir d'images, modélisé le problème sous forme de contraintes, puis implémenté deux modèles de solveur (Regular et Ternaire). Le projet inclut également des outils pour analyser l'impact de la taille, de la densité et de la structure des grilles sur les performances.",
-      "conclusion": "Ce projet m'a permis d'explorer concrètement la programmation par contraintes, de manipuler de nombreux résultats expérimentaux et de mieux comprendre le comportement algorithmique des solveurs sur des puzzles complexes."
-    },
-    "dinary": {
-      "description": "Application de paiement mobile révolutionnaire développée pour le marché algérien. Dinary propose une solution complète de paiement par QR code avec une architecture sophistiquée comprenant trois interfaces distinctes : Client, Commerçant et Administrateur.",
-      "details": "L'application intègre un backend robuste entièrement développé avec des fonctionnalités avancées : système d'authentification sécurisé, géolocalisation des commerçants sur carte interactive, système de parrainage, programme de récompenses multi-niveaux, et gestion des transactions en temps réel. L'interface administrateur offre un contrôle total avec des outils de vérification d'identité, modération des commerçants, et analytics détaillées.",
-      "conclusion": "Ce projet ambitieux démontre une maîtrise complète du développement full-stack avec une attention particulière à la sécurité des transactions financières et à l'expérience utilisateur dans le contexte du marché des paiements mobiles en Algérie.",
-      "sections": {
-        "login": {
-          "title": "Authentification & Inscription",
-          "description": "Système d'authentification sécurisé avec inscription utilisateur, validation des données et gestion des sessions. Interface intuitive pour l'accès aux différents types de comptes."
-        },
-        "client": {
-          "title": "Interface Client",
-          "description": "Application mobile complète pour les utilisateurs finaux avec paiement par QR code, géolocalisation des commerçants, système de récompenses et gestion du profil personnel."
-        },
-        "merchant": {
-          "title": "Interface Commerçant",
-          "description": "Tableau de bord professionnel pour les commerçants avec génération de QR codes, suivi des transactions, analytics des ventes et gestion du profil commercial."
-        },
-        "admin": {
-          "title": "Interface Administrateur",
-          "description": "Panel d'administration complet avec gestion des utilisateurs, modération des commerçants, vérification d'identité, analytics avancées et contrôle total de la plateforme."
-        }
-      }
-    }
-  },
-  "stats": {
-    "projects": "Projets"
-  },
-  "search": {
-    "placeholder": "Rechercher un projet, une techno...",
-    "noResults": "Aucun projet trouvé pour cette recherche."
-  },
-  "sort": {
-    "recent": "Récents",
-    "name": "Nom"
-  },
-  "view": {
-    "grid": "Vue grille",
-    "list": "Vue liste"
-  },
-  "footer": {
-    "made": "Fait avec ❤️ par Yanis M'rad",
-    "lang": "Langue"
-  }
+  "footer": { "source": "Code de ce site" },
+  "notFound": { "title": "Cette page n’existe pas", "text": "Le lien est peut-être ancien. Les réalisations, elles, sont toujours là.", "home": "Revenir à l’accueil" }
 }

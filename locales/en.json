@@ -1,211 +1,98 @@
 {
-  "nav": {
-    "home": "Home",
-    "about": "About",
-    "projects": "Projects",
-    "contact": "Contact"
-  },
+  "nav": { "projects": "Work", "lab": "Lab", "about": "About", "contact": "Contact", "open": "Open the menu", "close": "Close the menu", "main": "Main navigation", "skip": "Skip to content" },
+  "theme": { "toLight": "Switch to light theme", "toDark": "Switch to dark theme" },
+  "language": { "switch": "Français", "label": "Lire ce site en français" },
   "hero": {
-    "greeting": "Hi, I’m",
-    "intro": "20 years old, student passionate about computer science and technological innovation.",
-    "description": "Currently in my 2nd year of integrated prep at Polytech Nice Sophia Antipolis, I develop my computer science skills with a focus on programming, algorithms, and technological innovation.",
-    "cta": {
-      "projects": "See my projects",
-      "contact": "Get in touch",
-      "downloadCv": "Download my CV"
-    }
+    "title": "Websites and software for every trade.",
+    "intro": "I’m Yanis M’rad. I study computer engineering at Polytech Nice Sophia, and I design websites and apps for shops, associations and companies.",
+    "contact": "Talk about your project",
+    "projects": "See the work",
+    "choose": "Choose a trade",
+    "grid": "Nonogram grid, picture: {name}",
+    "solving": "The program reads the numbers and works out the picture…",
+    "solved": "Picture found in {time} ms, from the numbers alone.",
+    "failed": "Your browser cannot run the program. Here is the finished picture.",
+    "open": "See the {name} project"
   },
-  "skills": {
-    "title": "Skills",
-    "frontend": "Front-end",
-    "backend": "Back-end",
-    "tools": "Tools"
+  "work": { "title": "Selected work", "all": "All projects" },
+  "services": {
+    "title": "What I can build for you",
+    "items": [
+      { "title": "A site that gets you found and contacted", "text": "For a shop, a craftsperson or a restaurant. Clear pages, good photos, a solid place on Google and a site that feels right on a phone.", "projects": ["thomas-bouilhol", "grand-cafe-de-france", "terrascape-azur"] },
+      { "title": "A tool to replace the Excel file", "text": "Stock, tracking, alerts: a simple app the whole team can use, with the right access for each person.", "projects": ["labo-stock"] },
+      { "title": "Registration for your event", "text": "Form, payment tracking, participant list and an area for the organisers.", "projects": ["pharmathon-monastir", "forum-recherche-monastir"] },
+      { "title": "A complete application", "text": "Accounts, data, real time, administration. I build the interface and what runs behind it.", "projects": ["dinary-payment-app"] },
+      { "title": "A custom program", "text": "A calculation to automate, a scheduling or optimisation problem, in C, Java or Python.", "projects": ["nonogram-constraint-solver"] }
+    ]
   },
-  "recentProjects": {
-    "title": "Recent work",
-    "subtitle": "Discover two recent web projects built with Next.js, TypeScript, and Tailwind CSS.",
-    "all": "See all projects"
+  "lab": {
+    "title": "And under the hood?",
+    "intro": "Draw in the first grid. A program written in C receives only the numbers, never your drawing, and has to find it again. I started working on these grids, called nonograms, during my internship at CNRS.",
+    "draw": "Your drawing",
+    "drawHelp": "Click or drag to fill cells. With a keyboard: arrows to move, space to fill.",
+    "cell": "Row {row}, column {column}",
+    "found": "What the program finds",
+    "foundGrid": "Grid solved by the program",
+    "random": "Random drawing",
+    "clear": "Clear",
+    "one": "Only one drawing matches these numbers. Found in {time} ms.",
+    "many": "Several drawings give the same numbers. In yellow, cells that change from one to another. Found in {time} ms.",
+    "empty": "The grid is empty. Fill in a few cells.",
+    "failed": "Your browser cannot run the program.",
+    "codeTitle": "The same algorithm in three languages",
+    "tabs": "Language",
+    "c": "This is the version running on the page, compiled to WebAssembly. It weighs {size} KB.",
+    "java": "The object-oriented version, with immutable lines.",
+    "python": "The shortest one. The @cache decorator avoids doing the same work twice.",
+    "source": "Read the full file on GitHub"
   },
   "testimonials": {
-    "title": "What people say",
-    "subtitle": "A few testimonials from recent collaborations."
+    "title": "What clients say",
+    "items": [
+      { "quote": "He developed two essential platforms for us: the Pharmathon registration site and the Research Forum site. The result exceeded our expectations: clear interfaces, reliable registration system, payment management, complete back-office... everything was designed with seriousness and professionalism.", "name": "Selim M.", "role": "Events manager, 50th anniversary of the Monastir Faculty of Pharmacy" },
+      { "quote": "His work was impeccable: clear documentation, well-structured API, deadlines met and a real understanding of our business needs.", "name": "Karim", "role": "Founder of Dinary" }
+    ]
   },
-  "blog": {
-    "title": "News & articles",
-    "subtitle": "Some writings about web development, tools I use, and my discoveries.",
-    "readMore": "Read more",
-    "all": "See all articles"
-  },
-  "cta": {
-    "title": "Ready to collaborate?",
-    "subtitle": "I’m open for freelance work, internships and apprenticeships, and exciting projects. Let’s talk about your idea!",
-    "contact": "Get in touch",
-    "projects": "See my projects"
-  },
+  "cta": { "title": "Have a project, even a vague one?", "text": "Tell me in a few lines what you do and what is missing. No technical vocabulary needed.", "contact": "Write to Yanis" },
+  "projects": { "title": "Work", "intro": "Websites, applications and programs for very different trades." },
+  "project": { "back": "All projects", "need": "The need", "work": "What I built", "technologies": "Technologies", "code": "See the code", "image": "{name}, screenshot {n}", "next": "Next project", "tryLab": "Try a solver in the lab" },
   "about": {
-    "title": "About me",
-    "intro": "I’m {name}, 20 years old, student passionate about computer science.",
-    "presentation": "Currently in my 2nd year of integrated prep at Polytech Nice Sophia Antipolis, I develop my computer science skills with a focus on programming, algorithms, and new technologies.",
-    "passion": "Passionate about solving complex problems and technological innovation. I particularly enjoy the creative aspect of programming and the satisfaction of creating elegant and efficient solutions.",
-    "journey": "My journey",
-    "skills": "Technical skills",
-    "objectives": "My goals",
-    "goal1": "Create innovative web applications that positively impact users' lives.",
-    "goal2": "Find an apprenticeship to deepen my skills in a company.",
-    "goal3": "Specialize in the field of Artificial Intelligence.",
-    "goal4": "Improve my development skills by working for individuals and companies.",
-    "goal5": "Contribute to open source projects.",
-    "goal6": "Master web accessibility and performance.",
-    "contact": "Let’s talk?",
-    "contactSubtitle": "I'm open to apprenticeships, internships, freelance projects, or collaborations.",
-    "contactBtn": "Get in touch",
-    "timeline": {
-      "2024": {
-        "title": "2nd year Integrated Prep",
-        "description": "Deepening computer science, modern web projects."
-      },
-      "2024-stage": {
-        "title": "I3S Laboratory Internship",
-        "school": "CNRS - Sophia Antipolis",
-        "description": "One-month internship at I3S laboratory affiliated with CNRS. Research project on nonograms and constraint programming."
-      },
-      "2023": {
-        "title": "1st year Integrated Prep",
-        "description": "Basics in algorithms, data structures, programming."
-      },
-      "2023-bac": {
-        "title": "Tunisian Baccalaureate S",
-        "school": "Tunisia",
-        "description": "Science Baccalaureate, honors."
-      },
-      "2022": {
-        "title": "French General Baccalaureate",
-        "school": "France",
-        "description": "Mathematics/Physics-Chemistry specializations, high honors."
-      }
-    }
-  },
-  "nonogram": {
-    "description": "This first illustration shows a completely empty Nonogram grid with only the clues around it. It represents the initial state of the puzzle: no cell is filled yet and only the logical structure of the problem is visible.",
-    "generation": "This step corresponds to the automatic generation of grids: either randomly with controlled density, or from images converted into binary grids.",
-    "resolution": "Here the grid is filled randomly: black cell patterns are generated automatically while respecting a target density. This step illustrates how the system creates random Nonograms even before applying the solvers.",
-    "analysis": "This part illustrates the analysis of solver performance as a function of grid size, density and pattern structure.",
-    "details": "This image highlights the different steps in solving a Nonogram. We can see the progress of the solver which, using the clues, gradually deduces which cells must be filled or left empty until the grid becomes consistent.",
-    "learnings": "This visual shows a completely solved Nonogram. It illustrates the final result after applying constraint programming: the grid satisfies all the clues and reveals the hidden pattern we were trying to reconstruct.",
-    "conclusion": "The last illustration compares the behavior of the two solving models, Ternary and Regular, on similar puzzles. It highlights their differences in computation time, robustness and ability to handle grids of various sizes and structures.",
-    "zoomHint": "Click the image to open it in full size and better see all the details."
-  },
-  "projects": {
-    "devSection": {
-      "title": "Web development projects",
-      "subtitle": "Selection of complete web platforms and applications built with modern stacks for real-world needs (events, payments, user management, etc.)."
-    },
-    "algorithmsSection": {
-      "title": "Algorithms & Constraint Programming",
-      "subtitle": "Projects focused on modeling complex problems, solving them with constraints, and analyzing algorithmic performance."
-    },
-    "major": {
-      "title": "Major program developments",
-      "subtitle": "Showcase of complex programming projects from internships or research, with a focus on Nonograms and algorithmic analysis.",
-      "cta": "See the full story"
-    }
+    "title": "About",
+    "photo": "Yanis M’rad, smiling, sitting by a large window",
+    "p1": "I study computer engineering at Polytech Nice Sophia, on a work-study contract with Kyndryl. Alongside that, I build websites and apps for clients in Nice and in Tunisia.",
+    "p2": "I like both ends of the job equally: listening to a florist describe his work to turn it into a site, and finding out why an algorithm takes ten times too long.",
+    "p3": "Away from the screen, I have played the piano for 11 years and taught it, I hold a black belt in Shotokan karate and I scuba dive.",
+    "cv": "Download my CV (in French)",
+    "skillsTitle": "What I use",
+    "skills": [
+      { "name": "Languages", "items": "C, Java, Python, TypeScript, JavaScript, SQL" },
+      { "name": "Websites and apps", "items": "Next.js, React, Tailwind CSS, Node.js, Express" },
+      { "name": "Data", "items": "PostgreSQL, Supabase, MongoDB" },
+      { "name": "Algorithms", "items": "Constraint programming, Choco-Solver, performance analysis" },
+      { "name": "Going live", "items": "Git, Vercel, VPS server, search optimisation" },
+      { "name": "Spoken languages", "items": "French, Arabic, English (C1)" }
+    ],
+    "journeyTitle": "Background",
+    "journey": [
+      { "date": "Since 2026", "title": "Computer engineering degree, Polytech Nice Sophia", "text": "On a work-study contract with Kyndryl." },
+      { "date": "2025", "title": "Internship at the I3S laboratory, CNRS, Sophia Antipolis", "text": "Generating and solving nonograms with constraint programming." },
+      { "date": "2024 to 2026", "title": "Integrated preparatory cycle, Polytech Nice Sophia", "text": "Algorithms, mathematics, programming and first client projects." },
+      { "date": "2024", "title": "Tunisian baccalaureate, Monastir", "text": "Sciences, with honours." },
+      { "date": "2023", "title": "French general baccalaureate", "text": "With highest honours." }
+    ]
   },
   "contact": {
-    "title": "Contact",
-    "subtitle": "Have an idea, a project, or just want to chat? Feel free to send me a message.",
-    "form": {
-      "name": "Name",
-      "email": "Email",
-      "message": "Message",
-      "send": "Send",
-      "success": "Thanks! I’ll get back to you soon."
-    },
-    "info": {
-      "title": "Let’s stay in touch",
-      "email": "Email",
-      "location": "Location"
-    },
-    "social": "Social",
-    "availability": "Availability: open for internships, apprenticeships, freelance missions, and collaborations."
+    "title": "Let’s talk about your project",
+    "intro": "What do you do? What should the site or app make possible? A few lines are enough to start.",
+    "name": "Your name",
+    "email": "Your email",
+    "message": "Your message",
+    "send": "Send the message",
+    "sending": "Sending…",
+    "success": "Message sent. I will reply as soon as I can.",
+    "error": "The message was not sent. Try again, or write directly to {email}.",
+    "direct": "Or directly"
   },
-  "project": {
-    "back": "Back to projects",
-    "technologies": "Technologies",
-    "gallery": "Screenshots",
-    "about": "About the project",
-    "description": "This project was specifically developed to celebrate the 50th anniversary of the Faculty of Pharmacy of Monastir. It is a complete registration platform for the marathon and marchaton organized as part of this anniversary.",
-    "details": "The site integrates a user registration system with data validation, participant management and administration interface to retrieve all registered users' information. Particular attention was paid to user experience and data security.",
-    "conclusion": "This platform efficiently centralized event registrations while providing organizers with a complete and intuitive management tool.",
-    "source": "Source code",
-    "demo": "View demo",
-    "previous": "Previous image",
-    "next": "Next image",
-    "pharmathon": {
-      "description": "This project was specifically developed to celebrate the 50th anniversary of the Faculty of Pharmacy of Monastir. It is a complete registration platform for the marathon and marchaton organized as part of this anniversary.",
-      "details": "The site integrates a user registration system with data validation, participant management and administration interface to retrieve all registered users' information. Particular attention was paid to user experience and data security.",
-      "conclusion": "This platform efficiently centralized event registrations while providing organizers with a complete and intuitive management tool."
-    },
-    "terrascape": {
-      "description": "Business website for a company that manages and maintains terraces for restaurants and bars.",
-      "details": "Development of a professional showcase highlighting the company's services, with a portfolio gallery and an optimized contact form.",
-      "conclusion": "A modern and effective online presence to increase the company's visibility on the French Riviera."
-    },
-    "grandcafe": {
-      "description": "Business website for a French restaurant chain located in Nice on the French Riviera.",
-      "details": "Design of an elegant interface highlighting the menu, atmosphere, and history of the restaurant. The site serves as a digital showcase to attract both local and tourist clientele.",
-      "conclusion": "A refined online presence that reflects the brand image of this Nice establishment."
-    },
-    "forum": {
-      "description": "Event platform developed for the Research Forum of the Faculty of Pharmacy of Monastir. The system enables complete management of scientific events with paid registrations and participant tracking.",
-      "details": "The application integrates three distinct interfaces: an admin interface to manage users and add events to the calendar, a participant interface to register and make payments, and a speaker interface to view attendance statistics and manage their sessions.",
-      "conclusion": "This comprehensive solution facilitated forum organization by automating registration and payment management while providing real-time tracking tools for all event stakeholders."
-    },
-    "nonogram": {
-      "description": "Internship project at the I3S laboratory focused on Nonograms and constraint programming. The goal was to design a complete pipeline from automatic grid generation to solving with Choco-Solver.",
-      "details": "I developed a grid generator (both random and image-based), modeled the problem as constraints, and implemented two solver models (Regular and Ternary). The project also includes tools to analyse how grid size, density and structure impact performance.",
-      "conclusion": "This project allowed me to explore constraint programming in practice, handle many experimental results and better understand the algorithmic behaviour of solvers on complex puzzles."
-    },
-    "dinary": {
-      "description": "Revolutionary mobile payment application developed for the Algerian market. Dinary offers a complete QR code payment solution with sophisticated architecture featuring three distinct interfaces: Client, Merchant, and Administrator.",
-      "details": "The application integrates a robust backend entirely developed with advanced features: secure authentication system, merchant geolocation on interactive map, referral system, multi-level rewards program, and real-time transaction management. The admin interface provides total control with identity verification tools, merchant moderation, and detailed analytics.",
-      "conclusion": "This ambitious project demonstrates complete full-stack development mastery with particular attention to financial transaction security and user experience in the context of Algeria's mobile payment market.",
-      "sections": {
-        "login": {
-          "title": "Authentication & Registration",
-          "description": "Secure authentication system with user registration, data validation and session management. Intuitive interface for accessing different account types."
-        },
-        "client": {
-          "title": "Client Interface",
-          "description": "Complete mobile application for end users with QR code payment, merchant geolocation, rewards system and personal profile management."
-        },
-        "merchant": {
-          "title": "Merchant Interface",
-          "description": "Professional dashboard for merchants with QR code generation, transaction tracking, sales analytics and commercial profile management."
-        },
-        "admin": {
-          "title": "Administrator Interface",
-          "description": "Complete administration panel with user management, merchant moderation, identity verification, advanced analytics and total platform control."
-        }
-      }
-    }
-  },
-  "stats": {
-    "projects": "Projects"
-  },
-  "search": {
-    "placeholder": "Search a project, a tech...",
-    "noResults": "No projects found for this search."
-  },
-  "sort": {
-    "recent": "Recent",
-    "name": "Name"
-  },
-  "view": {
-    "grid": "Grid view",
-    "list": "List view"
-  },
-  "footer": {
-    "made": "Made with ❤️ by Yanis M'rad",
-    "lang": "Language"
-  }
+  "footer": { "source": "Code for this site" },
+  "notFound": { "title": "This page does not exist", "text": "The link may be out of date. The projects are still here.", "home": "Back to the home page" }
 }

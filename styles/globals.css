@@ -2,6 +2,136 @@
 @tailwind components;
 @tailwind utilities;
 
-html {
-  scroll-behavior: smooth;
+@layer base {
+  :root {
+    color-scheme: light;
+    --paper: 238 241 248;
+    --ink: 14 20 60;
+    --soft: 74 82 122;
+    --line: 199 206 226;
+    --link: 31 47 224;
+    --outremer: 31 47 224;
+    --nuit: 14 20 60;
+    --mimosa: 255 207 51;
+  }
+  .dark {
+    color-scheme: dark;
+    --paper: 11 15 46;
+    --ink: 233 237 250;
+    --soft: 164 173 212;
+    --line: 46 54 104;
+    --link: 160 172 255;
+    --outremer: 31 47 224;
+    --nuit: 5 8 30;
+  }
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    @apply bg-paper text-ink font-sans text-[1.0625rem] leading-relaxed antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display text-balance;
+    font-stretch: 112%;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+  }
+  h1 {
+    @apply text-[clamp(2.4rem,5.4vw,4.75rem)] font-extrabold;
+    line-height: 1.1;
+  }
+  h2 {
+    @apply text-[clamp(1.9rem,3.6vw,3rem)] font-extrabold;
+  }
+  h3 {
+    @apply text-xl font-bold;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+  }
+  :focus-visible {
+    outline: 3px solid rgb(var(--mimosa));
+    outline-offset: 3px;
+    box-shadow: 0 0 0 3px rgb(var(--nuit));
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-[78rem] px-5 sm:px-8;
+  }
+  .btn {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 px-5 font-semibold transition-colors;
+  }
+  .btn-mimosa {
+    @apply btn bg-mimosa text-[rgb(14_20_60)] hover:bg-white;
+  }
+  .btn-outline {
+    @apply btn border border-current hover:bg-white hover:text-[rgb(14_20_60)];
+  }
+  .btn-ink {
+    @apply btn bg-ink text-paper hover:bg-link;
+  }
+  .anchor {
+    @apply font-semibold text-link underline decoration-1 underline-offset-4 hover:decoration-2;
+  }
+}
+
+/* Nonogramme : la grille hérite de la couleur du texte autour d'elle. */
+.nonogram rect {
+  fill: currentColor;
+  transition: fill-opacity 140ms ease-out;
+}
+.nonogram .cell-0,
+.nonogram .cell-2 {
+  fill-opacity: 0.09;
+}
+.nonogram .cell-1 {
+  fill-opacity: 1;
+}
+.nonogram .cell-3 {
+  fill: rgb(var(--mimosa));
+  fill-opacity: 1;
+}
+.nonogram .dot {
+  fill: currentColor;
+  fill-opacity: 0.45;
+}
+.nonogram text {
+  fill: currentColor;
+  font: 500 0.46px '"Martian Mono Variable"', ui-monospace, monospace;
+  font-family: 'Martian Mono Variable', ui-monospace, monospace;
+}
+
+/* Coloration du code (Shiki, générée à la compilation). */
+.code {
+  --shiki-foreground: #dfe4fb;
+  --shiki-background: transparent;
+  --shiki-token-constant: #ffcf33;
+  --shiki-token-string: #ffcf33;
+  --shiki-token-comment: #929ccf;
+  --shiki-token-keyword: #93a4ff;
+  --shiki-token-parameter: #dfe4fb;
+  --shiki-token-function: #ffffff;
+  --shiki-token-string-expression: #ffcf33;
+  --shiki-token-punctuation: #b4bce6;
+  --shiki-token-link: #93a4ff;
+}
+.code pre {
+  @apply font-mono text-[0.72rem] leading-[1.75] sm:text-[0.78rem];
+  font-stretch: 87.5%;
+  outline-offset: -3px;
 }

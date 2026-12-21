@@ -5,11 +5,15 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "build:solver": "sh solver/build.sh",
+    "test:solver": "node solver/test.mjs"
   },
   "dependencies": {
+    "@fontsource-variable/anybody": "^5.3.1",
+    "@fontsource-variable/instrument-sans": "^5.3.1",
+    "@fontsource-variable/martian-mono": "^5.3.1",
     "autoprefixer": "^10.4.14",
-    "framer-motion": "^10.16.2",
     "lucide-react": "^0.291.0",
     "next": "14.2.35",
     "postcss": "^8.4.24",
@@ -21,6 +25,7 @@
     "@types/node": "^20.5.9",
     "@types/react": "^18.2.6",
     "baseline-browser-mapping": "^2.9.19",
+    "shiki": "^4.7.0",
     "typescript": "^5.2.2"
   }
 }

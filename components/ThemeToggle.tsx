@@ -1,23 +1,22 @@
-"use client";
+'use client';
 
-import { useTheme } from './ThemeProvider';
 import { Moon, Sun } from 'lucide-react';
+import { useTheme } from './ThemeProvider';
+import { useLocale } from '@/contexts/LocaleContext';
 
-/**
- * A button that toggles between light and dark themes. The current
- * theme is read from ThemeProvider and clicking the button flips
- * between the two modes. Icons from lucide-react are used to
- * visually indicate the active theme.
- */
 export default function ThemeToggle() {
   const { theme, toggleTheme } = useTheme();
+  const { m } = useLocale();
+  const label = theme === 'dark' ? m.theme.toLight : m.theme.toDark;
   return (
     <button
+      type="button"
       onClick={toggleTheme}
-      aria-label="Basculer le thème"
-      className="p-2 rounded-full transition-colors hover:bg-secondary/20 dark:hover:bg-primary/20"
+      aria-label={label}
+      title={label}
+      className="grid h-11 w-11 place-items-center hover:text-link"
     >
-      {theme === 'dark' ? <Sun size={20} /> : <Moon size={20} />}
+      {theme === 'dark' ? <Sun size={20} aria-hidden /> : <Moon size={20} aria-hidden />}
     </button>
   );
 }
